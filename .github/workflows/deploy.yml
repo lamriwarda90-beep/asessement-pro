@@ -37,7 +37,7 @@ jobs:
       - name: Build Assessment Pro
         run: npm run build
         env:
-          PUBLIC_URL: /asessment-pro
+          PUBLIC_URL: /asessement-pro
           CI: false
 
       - name: Upload application
