@@ -37,7 +37,7 @@ jobs:
       - name: Build Assessment Pro
         run: npm run build
         env:
-          PUBLIC_URL: /asessement-pro
+          PUBLIC_URL: /${{ github.event.repository.name }}
           CI: false
 
       - name: Upload application
