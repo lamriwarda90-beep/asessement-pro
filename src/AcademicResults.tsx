@@ -362,10 +362,11 @@ export default function AcademicResults({ classes, term, settings }: Props) {
             void save({
               ...latest.current.data,
               [r.key]: {
-                test: r.test,
-                exam: r.exam,
-                ...latest.current.data[r.key],
-                [name]: value,
+                ...(latest.current.data[r.key] ?? {
+  test: r.test,
+  exam: r.exam,
+}),
+[name]: value,
               },
             });
           }}
